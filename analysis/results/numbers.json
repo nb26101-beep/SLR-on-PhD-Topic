@@ -1,0 +1,465 @@
+{
+ "n": 49,
+ "n_setting": 31,
+ "n_purpose": 18,
+ "edu": {
+  "yes": [
+   31,
+   63.3
+  ],
+  "mention": [
+   18,
+   36.7
+  ]
+ },
+ "realtime": {
+  "partial": [
+   18,
+   36.7
+  ],
+  "no": [
+   17,
+   34.7
+  ],
+  "yes": [
+   14,
+   28.6
+  ]
+ },
+ "xai": {
+  "no": [
+   38,
+   77.6
+  ],
+  "partial": [
+   10,
+   20.4
+  ],
+  "yes": [
+   1,
+   2.0
+  ]
+ },
+ "demog": {
+  "partial": [
+   29,
+   59.2
+  ],
+  "no": [
+   20,
+   40.8
+  ]
+ },
+ "construct": {
+  "basic": [
+   20,
+   40.8
+  ],
+  "learning": [
+   16,
+   32.7
+  ],
+  "mapped": [
+   10,
+   20.4
+  ],
+  "polarity": [
+   3,
+   6.1
+  ]
+ },
+ "theory": {
+  "none": [
+   35,
+   71.4
+  ],
+  "background": [
+   8,
+   16.3
+  ],
+  "design": [
+   6,
+   12.2
+  ]
+ },
+ "recipient": {
+  "teacher": [
+   21,
+   42.9
+  ],
+  "none": [
+   14,
+   28.6
+  ],
+  "both": [
+   11,
+   22.4
+  ],
+  "learner": [
+   2,
+   4.1
+  ],
+  "system": [
+   1,
+   2.0
+  ]
+ },
+ "teaching": {
+  "no": [
+   45,
+   91.8
+  ],
+  "used": [
+   2,
+   4.1
+  ],
+  "claimed": [
+   1,
+   2.0
+  ],
+  "usertest": [
+   1,
+   2.0
+  ]
+ },
+ "family": {
+  "CNN": [
+   34,
+   69.4
+  ],
+  "CNN + temporal": [
+   10,
+   20.4
+  ],
+  "Recurrent": [
+   3,
+   6.1
+  ],
+  "Transformer": [
+   1,
+   2.0
+  ],
+  "MLP": [
+   1,
+   2.0
+  ]
+ },
+ "modality": {
+  "Face": [
+   41,
+   83.7
+  ],
+  "Text": [
+   3,
+   6.1
+  ],
+  "Multimodal": [
+   2,
+   4.1
+  ],
+  "Physiological": [
+   2,
+   4.1
+  ],
+  "Audio": [
+   1,
+   2.0
+  ]
+ },
+ "country": {
+  "India": [
+   14,
+   28.6
+  ],
+  "China": [
+   7,
+   14.3
+  ],
+  "Egypt": [
+   3,
+   6.1
+  ],
+  "Canada": [
+   3,
+   6.1
+  ],
+  "Vietnam": [
+   3,
+   6.1
+  ],
+  "Morocco": [
+   2,
+   4.1
+  ],
+  "Malaysia": [
+   2,
+   4.1
+  ],
+  "Indonesia": [
+   2,
+   4.1
+  ],
+  "Ukraine": [
+   2,
+   4.1
+  ],
+  "Thailand": [
+   1,
+   2.0
+  ],
+  "Saudi Arabia": [
+   1,
+   2.0
+  ],
+  "Macau": [
+   1,
+   2.0
+  ],
+  "Taiwan": [
+   1,
+   2.0
+  ],
+  "Romania": [
+   1,
+   2.0
+  ],
+  "Hong Kong": [
+   1,
+   2.0
+  ],
+  "United Kingdom": [
+   1,
+   2.0
+  ],
+  "United States": [
+   1,
+   2.0
+  ],
+  "South Africa": [
+   1,
+   2.0
+  ],
+  "Nigeria": [
+   1,
+   2.0
+  ],
+  "Switzerland": [
+   1,
+   2.0
+  ]
+ },
+ "speed_measured": [
+  7,
+  14.3
+ ],
+ "claims_clear": 14,
+ "claims_any": 32,
+ "clear_no_speed": [
+  8,
+  57.1
+ ],
+ "any_no_speed": [
+  26,
+  81.2
+ ],
+ "recorded": 22,
+ "recorded_no_consent": [
+  15,
+  68.2
+ ],
+ "public_code": [
+  3,
+  6.1
+ ],
+ "accuracy": {
+  "CK+": {
+   "n": 14,
+   "median": 97.0,
+   "min": 87.42,
+   "max": 100.0
+  },
+  "FER2013": {
+   "n": 12,
+   "median": 74.3,
+   "min": 66.2,
+   "max": 97.4
+  },
+  "Learners": {
+   "n": 19,
+   "median": 90.5,
+   "min": 70.0,
+   "max": 99.69
+  },
+  "RAF-DB": {
+   "n": 6,
+   "median": 85.5,
+   "min": 76.72,
+   "max": 91.86
+  }
+ },
+ "split": {
+  "overlap": {
+   "n": 6,
+   "median": 93.7,
+   "min": 79.3,
+   "max": 99.69,
+   "studies": [
+    "Boulanger et al., 2021",
+    "Long, 2021",
+    "Long, 2023",
+    "Zhang & Wang, 2024",
+    "Sethi & Jaiswal, 2022",
+    "Lin et al., 2020"
+   ]
+  },
+  "separate": {
+   "n": 2,
+   "median": 71.8,
+   "min": 70.0,
+   "max": 73.67,
+   "studies": [
+    "Ashwin & Guddeti, 2020",
+    "Mai et al., 2022"
+   ]
+  },
+  "unstated": {
+   "n": 11,
+   "median": 90.5,
+   "min": 81.9,
+   "max": 98.09,
+   "studies": [
+    "Bao et al., 2024",
+    "Kabir et al., 2024",
+    "Kabir et al., 2023",
+    "Evangeline & Parkavi, 2024",
+    "Radharani et al., 2026",
+    "Gupta et al., 2023b",
+    "Jagadeesh & Baranidharan, 2022",
+    "El Kabtane et al., 2026",
+    "Aly & Alotaibi, 2025",
+    "Wang et al., 2025",
+    "Asaju & Vadapalli, 2022"
+   ]
+  }
+ },
+ "qa": {
+  "Clear Research Objective": {
+   "yes": 48,
+   "partial": 1,
+   "no": 0,
+   "points_pct": 99.0
+  },
+  "Appropriate Methodology": {
+   "yes": 44,
+   "partial": 4,
+   "no": 1,
+   "points_pct": 93.9
+  },
+  "Reproducibility": {
+   "yes": 2,
+   "partial": 44,
+   "no": 3,
+   "points_pct": 49.0
+  },
+  "Dataset Adequately Described": {
+   "yes": 13,
+   "partial": 35,
+   "no": 1,
+   "points_pct": 62.2
+  },
+  "Appropriate Evaluation Metrics": {
+   "yes": 25,
+   "partial": 22,
+   "no": 2,
+   "points_pct": 73.5
+  },
+  "Comparison to Baselines / SOTA": {
+   "yes": 25,
+   "partial": 21,
+   "no": 3,
+   "points_pct": 72.4
+  },
+  "XAI Sufficiently Evaluated": {
+   "yes": 1,
+   "partial": 10,
+   "no": 38,
+   "points_pct": 12.2
+  },
+  "Limitations Explicitly Acknowledged": {
+   "yes": 24,
+   "partial": 21,
+   "no": 4,
+   "points_pct": 70.4
+  }
+ },
+ "qa_total": {
+  "mean": 10.65,
+  "sd": 2.23,
+  "min": 2,
+  "max": 14
+ },
+ "year_qa_spearman": [
+  -0.003,
+  0.982
+ ],
+ "years": {
+  "2018": 1,
+  "2020": 3,
+  "2021": 4,
+  "2022": 5,
+  "2023": 10,
+  "2024": 11,
+  "2025": 10,
+  "2026": 5
+ },
+ "latency_ms": {
+  "min": 31.2,
+  "max": 1200.0,
+  "studies": 7,
+  "hardware_named": 4
+ },
+ "by_group": {
+  "purpose": {
+   "n": 18,
+   "claims_clear": 3,
+   "speed": 1,
+   "xai_tested": 0,
+   "xai_shown": 4,
+   "code": 1,
+   "theory": 0,
+   "qa_mean": 10.78
+  },
+  "setting": {
+   "n": 31,
+   "claims_clear": 11,
+   "speed": 6,
+   "xai_tested": 1,
+   "xai_shown": 6,
+   "code": 2,
+   "theory": 6,
+   "qa_mean": 10.58
+  }
+ },
+ "prisma": {
+  "ScienceDirect": 423,
+  "Scopus": 239,
+  "WebOfScience": 196,
+  "IEEEXplore": 47,
+  "duplicates": 178,
+  "excluded_title": 623,
+  "not_retrieved": 3,
+  "no_metrics": 11,
+  "no_dl": 11,
+  "no_education": 22,
+  "wrong_type": 1,
+  "identified": 905,
+  "screened": 727,
+  "sought": 104,
+  "assessed": 101,
+  "no_dl_total": 13,
+  "no_education_total": 27,
+  "excluded_full": 52,
+  "included": 49
+ },
+ "scope": "main"
+}

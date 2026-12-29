@@ -1,0 +1,14 @@
+id,hardware,value,unit,page
+4,GPU,32,fps,p11
+4,CPU,14,fps,p11
+4,Jetson Nano,19,fps,p11
+310,GPU,28,fps,p32
+310,CPU,12,fps,p32
+310,Jetson Nano,15,fps,p32
+495,CPU,45,ms,p18
+495,Jetson Nano,52,ms,p18
+495,Raspberry Pi 4,94,ms,p18
+125,GPU,1200,ms,p21
+15,Not stated,42,ms,p28
+21,Not stated,120,ms,p4
+337,Not stated,336,ms,p4

@@ -1,0 +1,489 @@
+{
+ "n": 56,
+ "n_setting": 32,
+ "n_purpose": 24,
+ "edu": {
+  "yes": [
+   32,
+   57.1
+  ],
+  "mention": [
+   19,
+   33.9
+  ],
+  "no": [
+   5,
+   8.9
+  ]
+ },
+ "realtime": {
+  "no": [
+   20,
+   35.7
+  ],
+  "partial": [
+   19,
+   33.9
+  ],
+  "yes": [
+   17,
+   30.4
+  ]
+ },
+ "xai": {
+  "no": [
+   44,
+   78.6
+  ],
+  "partial": [
+   11,
+   19.6
+  ],
+  "yes": [
+   1,
+   1.8
+  ]
+ },
+ "demog": {
+  "partial": [
+   32,
+   57.1
+  ],
+  "no": [
+   23,
+   41.1
+  ],
+  "yes": [
+   1,
+   1.8
+  ]
+ },
+ "construct": {
+  "basic": [
+   25,
+   44.6
+  ],
+  "learning": [
+   16,
+   28.6
+  ],
+  "mapped": [
+   10,
+   17.9
+  ],
+  "polarity": [
+   5,
+   8.9
+  ]
+ },
+ "theory": {
+  "none": [
+   41,
+   73.2
+  ],
+  "background": [
+   8,
+   14.3
+  ],
+  "design": [
+   7,
+   12.5
+  ]
+ },
+ "recipient": {
+  "teacher": [
+   22,
+   39.3
+  ],
+  "none": [
+   19,
+   33.9
+  ],
+  "both": [
+   11,
+   19.6
+  ],
+  "system": [
+   2,
+   3.6
+  ],
+  "learner": [
+   2,
+   3.6
+  ]
+ },
+ "teaching": {
+  "no": [
+   52,
+   92.9
+  ],
+  "used": [
+   2,
+   3.6
+  ],
+  "claimed": [
+   1,
+   1.8
+  ],
+  "usertest": [
+   1,
+   1.8
+  ]
+ },
+ "family": {
+  "CNN": [
+   38,
+   67.9
+  ],
+  "CNN + temporal": [
+   10,
+   17.9
+  ],
+  "Recurrent": [
+   3,
+   5.4
+  ],
+  "Not deep learning": [
+   2,
+   3.6
+  ],
+  "Transformer": [
+   2,
+   3.6
+  ],
+  "MLP": [
+   1,
+   1.8
+  ]
+ },
+ "modality": {
+  "Face": [
+   45,
+   80.4
+  ],
+  "Physiological": [
+   4,
+   7.1
+  ],
+  "Text": [
+   3,
+   5.4
+  ],
+  "Multimodal": [
+   3,
+   5.4
+  ],
+  "Audio": [
+   1,
+   1.8
+  ]
+ },
+ "country": {
+  "India": [
+   15,
+   26.8
+  ],
+  "China": [
+   10,
+   17.9
+  ],
+  "Egypt": [
+   3,
+   5.4
+  ],
+  "Canada": [
+   3,
+   5.4
+  ],
+  "Vietnam": [
+   3,
+   5.4
+  ],
+  "Morocco": [
+   2,
+   3.6
+  ],
+  "Malaysia": [
+   2,
+   3.6
+  ],
+  "Indonesia": [
+   2,
+   3.6
+  ],
+  "Ukraine": [
+   2,
+   3.6
+  ],
+  "Thailand": [
+   1,
+   1.8
+  ],
+  "Saudi Arabia": [
+   1,
+   1.8
+  ],
+  "Macau": [
+   1,
+   1.8
+  ],
+  "Taiwan": [
+   1,
+   1.8
+  ],
+  "Romania": [
+   1,
+   1.8
+  ],
+  "Hong Kong": [
+   1,
+   1.8
+  ],
+  "Spain": [
+   1,
+   1.8
+  ],
+  "United Kingdom": [
+   1,
+   1.8
+  ],
+  "United States": [
+   1,
+   1.8
+  ],
+  "South Africa": [
+   1,
+   1.8
+  ],
+  "Nigeria": [
+   1,
+   1.8
+  ],
+  "Iran": [
+   1,
+   1.8
+  ],
+  "Switzerland": [
+   1,
+   1.8
+  ],
+  "Japan": [
+   1,
+   1.8
+  ]
+ },
+ "speed_measured": [
+  7,
+  12.5
+ ],
+ "claims_clear": 17,
+ "claims_any": 36,
+ "clear_no_speed": [
+  11,
+  64.7
+ ],
+ "any_no_speed": [
+  30,
+  83.3
+ ],
+ "recorded": 23,
+ "recorded_no_consent": [
+  15,
+  65.2
+ ],
+ "public_code": [
+  4,
+  7.1
+ ],
+ "accuracy": {
+  "CK+": {
+   "n": 14,
+   "median": 97.0,
+   "min": 87.42,
+   "max": 100.0
+  },
+  "FER2013": {
+   "n": 12,
+   "median": 74.3,
+   "min": 66.2,
+   "max": 97.4
+  },
+  "Learners": {
+   "n": 19,
+   "median": 90.5,
+   "min": 70.0,
+   "max": 99.69
+  },
+  "RAF-DB": {
+   "n": 6,
+   "median": 85.5,
+   "min": 76.72,
+   "max": 91.86
+  }
+ },
+ "split": {
+  "overlap": {
+   "n": 6,
+   "median": 93.7,
+   "min": 79.3,
+   "max": 99.69,
+   "studies": [
+    "Boulanger et al., 2021",
+    "Long, 2021",
+    "Long, 2023",
+    "Zhang & Wang, 2024",
+    "Sethi & Jaiswal, 2022",
+    "Lin et al., 2020"
+   ]
+  },
+  "separate": {
+   "n": 2,
+   "median": 71.8,
+   "min": 70.0,
+   "max": 73.67,
+   "studies": [
+    "Ashwin & Guddeti, 2020",
+    "Mai et al., 2022"
+   ]
+  },
+  "unstated": {
+   "n": 11,
+   "median": 90.5,
+   "min": 81.9,
+   "max": 98.09,
+   "studies": [
+    "Bao et al., 2024",
+    "Kabir et al., 2024",
+    "Kabir et al., 2023",
+    "Evangeline & Parkavi, 2024",
+    "Radharani et al., 2026",
+    "Gupta et al., 2023b",
+    "Jagadeesh & Baranidharan, 2022",
+    "El Kabtane et al., 2026",
+    "Aly & Alotaibi, 2025",
+    "Wang et al., 2025",
+    "Asaju & Vadapalli, 2022"
+   ]
+  }
+ },
+ "qa": {
+  "Clear Research Objective": {
+   "yes": 55,
+   "partial": 1,
+   "no": 0,
+   "points_pct": 99.1
+  },
+  "Appropriate Methodology": {
+   "yes": 50,
+   "partial": 5,
+   "no": 1,
+   "points_pct": 93.8
+  },
+  "Reproducibility": {
+   "yes": 3,
+   "partial": 50,
+   "no": 3,
+   "points_pct": 50.0
+  },
+  "Dataset Adequately Described": {
+   "yes": 15,
+   "partial": 40,
+   "no": 1,
+   "points_pct": 62.5
+  },
+  "Appropriate Evaluation Metrics": {
+   "yes": 29,
+   "partial": 24,
+   "no": 3,
+   "points_pct": 73.2
+  },
+  "Comparison to Baselines / SOTA": {
+   "yes": 29,
+   "partial": 23,
+   "no": 4,
+   "points_pct": 72.3
+  },
+  "XAI Sufficiently Evaluated": {
+   "yes": 1,
+   "partial": 11,
+   "no": 44,
+   "points_pct": 11.6
+  },
+  "Limitations Explicitly Acknowledged": {
+   "yes": 28,
+   "partial": 24,
+   "no": 4,
+   "points_pct": 71.4
+  }
+ },
+ "qa_total": {
+  "mean": 10.68,
+  "sd": 2.26,
+  "min": 2,
+  "max": 14
+ },
+ "year_qa_spearman": [
+  -0.021,
+  0.879
+ ],
+ "years": {
+  "2018": 1,
+  "2020": 3,
+  "2021": 5,
+  "2022": 7,
+  "2023": 10,
+  "2024": 14,
+  "2025": 11,
+  "2026": 5
+ },
+ "latency_ms": {
+  "min": 31.2,
+  "max": 1200.0,
+  "studies": 7,
+  "hardware_named": 4
+ },
+ "by_group": {
+  "purpose": {
+   "n": 24,
+   "claims_clear": 6,
+   "speed": 1,
+   "xai_tested": 0,
+   "xai_shown": 5,
+   "code": 2,
+   "theory": 0,
+   "qa_mean": 10.79
+  },
+  "setting": {
+   "n": 32,
+   "claims_clear": 11,
+   "speed": 6,
+   "xai_tested": 1,
+   "xai_shown": 6,
+   "code": 2,
+   "theory": 7,
+   "qa_mean": 10.59
+  }
+ },
+ "prisma": {
+  "ScienceDirect": 423,
+  "Scopus": 239,
+  "WebOfScience": 196,
+  "IEEEXplore": 47,
+  "duplicates": 178,
+  "excluded_title": 623,
+  "not_retrieved": 3,
+  "no_metrics": 11,
+  "no_dl": 11,
+  "no_education": 22,
+  "wrong_type": 1,
+  "identified": 905,
+  "screened": 727,
+  "sought": 104,
+  "assessed": 101,
+  "no_dl_total": 11,
+  "no_education_total": 22,
+  "excluded_full": 45,
+  "included": 56
+ },
+ "scope": "all"
+}

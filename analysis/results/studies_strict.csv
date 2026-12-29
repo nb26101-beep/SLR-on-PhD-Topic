@@ -1,0 +1,32 @@
+id,dl,edu,realtime,xai,demog,label,country,family,modality,construct,theory,recipient,teaching,recorded_learners,consent,split,public_code,exclusion_reason,year,Clear Research Objective,Appropriate Methodology,Reproducibility,Dataset Adequately Described,Appropriate Evaluation Metrics,Comparison to Baselines / SOTA,XAI Sufficiently Evaluated,Limitations Explicitly Acknowledged,qa_total,speed,group
+4,yes,yes,yes,no,partial,"Aly et al., 2023",Egypt,CNN,Face,basic,none,both,no,0,na,na,0,,2023,yes,yes,partial,partial,partial,yes,no,partial,10,yes,setting
+7,yes,yes,no,no,no,"Feng et al., 2020",China,CNN + temporal,Text,learning,design,teacher,no,0,na,na,1,,2020,yes,yes,partial,partial,partial,partial,no,yes,10,no,setting
+14,yes,yes,partial,no,partial,"Li et al., 2025",China,CNN,Face,basic,none,none,no,1,no,na,0,,2025,yes,yes,partial,partial,partial,partial,no,yes,10,no,setting
+15,yes,yes,yes,partial,partial,"Aly & Alotaibi, 2025",Egypt,CNN + temporal,Face,mapped,none,teacher,no,1,yes,unstated,0,,2025,yes,yes,partial,yes,partial,partial,partial,yes,12,yes,setting
+21,yes,yes,yes,no,no,"Shao et al., 2024",Macau,CNN + temporal,Face,learning,none,teacher,claimed,1,no,na,0,,2024,yes,partial,no,no,partial,no,no,no,4,yes,setting
+22,yes,yes,no,no,partial,"Bao et al., 2024",China,CNN,Multimodal,learning,none,none,no,1,yes,unstated,0,,2024,yes,yes,partial,partial,yes,partial,no,yes,11,no,setting
+23,yes,yes,no,no,partial,"Mai et al., 2022",China,CNN + temporal,Face,mapped,design,teacher,no,1,no,separate,0,,2022,yes,yes,partial,partial,partial,yes,no,partial,10,no,setting
+31,yes,yes,partial,no,partial,"Kabir et al., 2024",Canada,CNN,Face,learning,background,both,no,0,na,unstated,0,,2024,yes,yes,partial,yes,yes,yes,no,yes,13,no,setting
+32,yes,yes,no,no,no,"Lin et al., 2020",Taiwan,CNN + temporal,Face,polarity,design,system,no,1,no,overlap,0,,2020,yes,yes,partial,yes,partial,partial,no,yes,11,no,setting
+33,yes,yes,partial,no,no,"Jagadeesh & Baranidharan, 2022",India,CNN + temporal,Face,basic,background,teacher,no,1,no,unstated,0,,2022,yes,yes,partial,partial,yes,yes,no,partial,11,no,setting
+35,yes,yes,yes,no,no,"Gupta et al., 2023b",India,CNN,Face,mapped,none,teacher,no,1,no,unstated,0,,2023,yes,yes,partial,partial,yes,yes,no,partial,11,no,setting
+40,yes,yes,partial,no,partial,"Zhang & Wang, 2024",Hong Kong,CNN,Face,learning,none,teacher,no,0,na,overlap,0,,2024,yes,yes,partial,partial,yes,yes,no,yes,12,no,setting
+42,yes,yes,partial,no,partial,"Kabir et al., 2023",Canada,CNN,Face,learning,background,learner,no,0,na,unstated,0,,2023,yes,yes,partial,partial,yes,yes,no,yes,12,no,setting
+48,yes,yes,partial,no,no,"Abdellaoui et al., 2024",Morocco,CNN,Face,learning,background,teacher,no,1,yes,na,0,,2024,yes,yes,no,partial,partial,partial,no,yes,9,no,setting
+58,yes,yes,yes,partial,partial,"Long, 2023",Vietnam,CNN,Face,basic,none,both,no,1,no,overlap,0,,2023,yes,yes,partial,yes,partial,yes,partial,partial,12,no,setting
+80,yes,yes,partial,no,no,"Mustaffa & Alsulaimani, 2025",Malaysia,CNN,Face,learning,none,teacher,usertest,0,na,na,0,,2025,yes,yes,partial,partial,yes,partial,no,yes,11,no,setting
+85,yes,yes,yes,partial,partial,"Wang et al., 2025",China,Transformer,Face,basic,none,both,no,1,yes,unstated,1,,2025,yes,yes,yes,yes,partial,yes,partial,yes,14,no,setting
+87,yes,yes,yes,no,partial,"Gupta et al., 2023a",India,CNN,Face,mapped,none,both,no,1,no,na,0,,2023,yes,yes,partial,yes,yes,yes,no,yes,13,no,setting
+125,yes,yes,no,no,partial,"Ashwin & Guddeti, 2020",India,CNN,Face,learning,design,both,no,1,yes,separate,0,,2020,yes,yes,partial,partial,yes,yes,no,partial,11,yes,setting
+143,yes,yes,partial,no,no,"Asaju & Vadapalli, 2022",South Africa,CNN + temporal,Face,learning,background,both,no,1,yes,unstated,0,,2022,yes,yes,partial,partial,yes,yes,no,no,10,no,setting
+149,yes,yes,no,no,no,"Zang, 2025",China,Recurrent,Text,polarity,none,both,no,0,na,na,0,,2025,yes,yes,partial,partial,yes,yes,no,yes,12,no,setting
+157,yes,yes,yes,no,partial,"Wang et al., 2024",Malaysia,CNN,Face,mapped,none,teacher,no,1,no,na,0,,2024,yes,yes,partial,partial,partial,partial,no,partial,9,no,setting
+162,yes,yes,no,partial,partial,"Long, 2021",Vietnam,CNN,Face,basic,none,teacher,no,1,no,overlap,0,,2021,yes,yes,partial,yes,partial,yes,partial,partial,12,no,setting
+185,yes,yes,no,yes,partial,"Boulanger et al., 2021",Canada,CNN,Face,learning,background,learner,no,0,na,overlap,0,,2021,yes,yes,partial,yes,yes,partial,yes,yes,14,no,setting
+201,yes,yes,yes,no,partial,"Manu et al., 2026",Indonesia,CNN,Face,basic,design,both,used,1,yes,na,0,,2026,yes,yes,partial,partial,yes,no,no,yes,10,no,setting
+241,yes,yes,partial,no,no,"Lofandri & Salameh, 2024",Indonesia,CNN,Face,mapped,design,teacher,used,1,no,na,0,,2024,partial,no,no,partial,no,no,no,no,2,no,setting
+337,yes,yes,yes,no,partial,"El Kabtane et al., 2026",Morocco,CNN,Face,mapped,background,teacher,no,1,no,unstated,0,,2026,yes,yes,partial,partial,partial,partial,no,yes,10,yes,setting
+381,yes,yes,no,no,partial,"Evangeline & Parkavi, 2024",India,CNN,Face,learning,none,none,no,0,na,unstated,0,,2024,yes,yes,partial,partial,partial,partial,no,partial,9,no,setting
+495,yes,yes,yes,partial,partial,"Radharani et al., 2026",India,CNN,Face,learning,none,teacher,no,1,no,unstated,0,,2026,yes,yes,partial,yes,partial,yes,partial,partial,12,yes,setting
+517,yes,yes,partial,no,partial,"Sethi & Jaiswal, 2022",India,CNN,Face,learning,none,teacher,no,1,no,overlap,0,,2022,yes,yes,partial,partial,partial,partial,no,partial,9,no,setting
+671,yes,yes,no,partial,no,"Liu et al., 2021",China,CNN,Face,basic,none,none,no,1,no,na,0,,2021,yes,yes,partial,partial,yes,yes,partial,partial,12,no,setting
